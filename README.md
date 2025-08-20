@@ -27,4 +27,5 @@ Run the files in the following order:
 	- Parses and filters the LLM output, summarizes the results, and exports a table of results for analysis.
 
 ## Analysis
-The results in `postProcess.csv` are intended to be manually compared to the actual survey results in `economistPoll.pdf` to assess the predictive power of the synthetic agent approach.
+The results in `postProcess.csv` are intended to be manually compared to a The Economist/YouGov Poll to assess the predictive power of the synthetic agent approach.
+We have used a poll conducted surveying 1635 U.S. Adult citizens conducted August 9 - 11, 2025. The poll was removed from the repo to avoid copyright violations.
